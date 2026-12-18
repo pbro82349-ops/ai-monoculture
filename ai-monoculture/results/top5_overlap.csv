@@ -1,9 +1,0 @@
-,OpenAI,Anthropic,Google,xAI,Meta,DeepSeek,Alibaba,Mistral AI
-OpenAI,,2.8,3.6,3.4,2.8,3.5,3.2,
-Anthropic,2.8,,3.4,2.2,2.8,2.0,3.4,
-Google,3.6,3.4,,3.6,3.2,3.5,3.2,
-xAI,3.4,2.2,3.6,,2.6,3.75,2.4,
-Meta,2.8,2.8,3.2,2.6,,2.0,3.2,
-DeepSeek,3.5,2.0,3.5,3.75,2.0,,2.25,
-Alibaba,3.2,3.4,3.2,2.4,3.2,2.25,,
-Mistral AI,,,,,,,,
