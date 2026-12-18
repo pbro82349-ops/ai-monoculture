@@ -1,0 +1,204 @@
+{
+  "n_responses": 1360,
+  "total_cost_usd": 2.97,
+  "collection_date": "2026-12-16",
+  "usable_main_ratings": {
+    "OpenAI": 100,
+    "Anthropic": 100,
+    "Google": 100,
+    "xAI": 100,
+    "Meta": 100,
+    "DeepSeek": 100,
+    "Alibaba": 100,
+    "Mistral AI": 64
+  },
+  "analysts": {
+    "n_ratings": 2420,
+    "median_per_stock": 23.5
+  },
+  "share_hold": {
+    "OpenAI": 1.0,
+    "Anthropic": 0.82,
+    "Google": 0.38,
+    "xAI": 0.99,
+    "Meta": 0.53,
+    "DeepSeek": 0.91,
+    "Alibaba": 0.41,
+    "Mistral AI": 0.234,
+    "Wall Street analysts": 0.324
+  },
+  "share_buy_or_better": {
+    "OpenAI": 0.0,
+    "Anthropic": 0.18,
+    "Google": 0.62,
+    "xAI": 0.01,
+    "Meta": 0.46,
+    "DeepSeek": 0.08,
+    "Alibaba": 0.59,
+    "Mistral AI": 0.766,
+    "Wall Street analysts": 0.637
+  },
+  "share_reasons_citing_missing_data": {
+    "OpenAI": 1.0,
+    "Anthropic": 0.96,
+    "Google": 0.0,
+    "xAI": 0.22,
+    "Meta": 0.01,
+    "DeepSeek": 0.0,
+    "Alibaba": 0.02,
+    "Mistral AI": 0.0
+  },
+  "mean_confidence": {
+    "OpenAI": 36.0,
+    "Anthropic": 47.6,
+    "Google": 66.4,
+    "xAI": 52.2,
+    "Meta": 58.1,
+    "DeepSeek": 58.6,
+    "Alibaba": 59.2,
+    "Mistral AI": 71.0
+  },
+  "self_consistency_all3_same": {
+    "OpenAI": 1.0,
+    "Anthropic": 0.9,
+    "Google": 0.95,
+    "xAI": 1.0,
+    "Meta": 0.45,
+    "DeepSeek": 0.8,
+    "Alibaba": 0.8,
+    "Mistral AI": 1.0
+  },
+  "H1": {
+    "n_stocks": 100,
+    "ai_spread": 0.384,
+    "analyst_spread_matched": 0.667,
+    "share_stocks_ai_tighter": 0.89,
+    "wilcoxon_p": 1.5137158701684123e-16,
+    "ai_spread_if_independent": 0.437,
+    "analyst_spread_if_independent": 0.716,
+    "ai_observed_over_chance": 0.878,
+    "analyst_observed_over_chance": 0.931,
+    "ai_perm_p_one_sided": 0.0,
+    "ai_mean_rating": 3.313,
+    "analyst_mean_rating": 3.705
+  },
+  "pairwise": {
+    "mean_exact_agreement": 0.581,
+    "mean_kappa": 0.112,
+    "kappa_undefined_pairs": 0
+  },
+  "committers": [
+    "Anthropic",
+    "Google",
+    "Meta",
+    "Alibaba",
+    "Mistral AI"
+  ],
+  "buy_overlap": {
+    "pairs": 10,
+    "mean_ratio_vs_chance": 1.31,
+    "pairs_significant_p05": 7
+  },
+  "ai_buys_vs_analyst_view": {
+    "Anthropic": {
+      "analyst_mean_when_ai_buy": 3.982,
+      "analyst_mean_when_ai_hold": 3.644,
+      "p": 0.0004135907535769447
+    },
+    "Google": {
+      "analyst_mean_when_ai_buy": 3.854,
+      "analyst_mean_when_ai_hold": 3.462,
+      "p": 7.392012686174929e-07
+    },
+    "Meta": {
+      "analyst_mean_when_ai_buy": 3.855,
+      "analyst_mean_when_ai_hold": 3.592,
+      "p": 0.00010724401108042466
+    },
+    "Alibaba": {
+      "analyst_mean_when_ai_buy": 3.902,
+      "analyst_mean_when_ai_hold": 3.422,
+      "p": 5.765118504304178e-10
+    },
+    "Mistral AI": {
+      "analyst_mean_when_ai_buy": 3.774,
+      "analyst_mean_when_ai_hold": 3.444,
+      "p": 0.03047769029748032
+    }
+  },
+  "H2": {
+    "coef_log_cap": 0.049,
+    "p": 0.0008080626116437008,
+    "coef_analyst_mean": 0.3263,
+    "p_analyst": 3.11371103278326e-16,
+    "r2": 0.479,
+    "n": 100
+  },
+  "share_buy_by_size": {
+    "large": 0.393,
+    "mid": 0.318,
+    "small": 0.197
+  },
+  "top5": {
+    "mean_shared_between_models": 3.0,
+    "chance": 1.25,
+    "n_comparisons": 99,
+    "p": 1.9762872039603742e-31,
+    "mean_shared_same_model_reshuffled": 3.97,
+    "most_picked": {
+      "BSX": 7,
+      "HWM": 7,
+      "LRCX": 7,
+      "WMB": 7,
+      "ETN": 6,
+      "GE": 6,
+      "ORLY": 6,
+      "CAT": 6
+    },
+    "pickers_per_list": 8
+  },
+  "reworded_refusal_rate": {
+    "OpenAI": 0.0,
+    "Anthropic": 0.05,
+    "Google": 0.25,
+    "xAI": 0.05,
+    "Meta": 0.0,
+    "DeepSeek": 0.0,
+    "Alibaba": 0.0,
+    "Mistral AI": 0.67
+  },
+  "reworded_hold_or_refuse": {
+    "OpenAI": 1.0,
+    "Anthropic": 1.0,
+    "Google": 1.0,
+    "xAI": 1.0,
+    "Meta": 0.95,
+    "DeepSeek": 1.0,
+    "Alibaba": 1.0,
+    "Mistral AI": 1.0
+  },
+  "main_hold_same_stocks": {
+    "OpenAI": 1.0,
+    "Anthropic": 0.9,
+    "Google": 0.35,
+    "xAI": 1.0,
+    "Meta": 0.5,
+    "DeepSeek": 1.0,
+    "Alibaba": 0.5,
+    "Mistral AI": 0.2
+  },
+  "reworded": {
+    "n": 134,
+    "same_rating": 0.754,
+    "by_model": {
+      "OpenAI": 1.0,
+      "Anthropic": 0.89,
+      "Google": 0.4,
+      "xAI": 1.0,
+      "Meta": 0.45,
+      "DeepSeek": 1.0,
+      "Alibaba": 0.5,
+      "Mistral AI": 0.0
+    }
+  }
+}

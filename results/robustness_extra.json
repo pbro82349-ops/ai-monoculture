@@ -1,0 +1,121 @@
+{
+  "buys_per_model": {
+    "OpenAI": 0,
+    "Anthropic": 18,
+    "Google": 62,
+    "xAI": 1,
+    "Meta": 46,
+    "DeepSeek": 8,
+    "Alibaba": 59,
+    "Mistral AI": 49
+  },
+  "four_committers_only": {
+    "k_models": 4,
+    "ai_spread": 0.276,
+    "analyst_spread": 0.558,
+    "ai_tighter_share": 0.92,
+    "wilcoxon_p": 1.1676417541676908e-16,
+    "ai_chance": 0.382,
+    "analyst_chance": 0.598,
+    "ai_ratio": 0.723,
+    "analyst_ratio": 0.934,
+    "ratio_gap_ai_minus_analyst": -0.211,
+    "gap_ci95": [
+      -0.362,
+      -0.046
+    ],
+    "models": [
+      "Google",
+      "Meta",
+      "Alibaba",
+      "Mistral AI"
+    ]
+  },
+  "buys_ge5": {
+    "k_models": 6,
+    "ai_spread": 0.368,
+    "analyst_spread": 0.635,
+    "ai_tighter_share": 0.89,
+    "wilcoxon_p": 4.880034421013085e-16,
+    "ai_chance": 0.453,
+    "analyst_chance": 0.683,
+    "ai_ratio": 0.813,
+    "analyst_ratio": 0.93,
+    "ratio_gap_ai_minus_analyst": -0.117,
+    "gap_ci95": [
+      -0.232,
+      -0.009
+    ],
+    "models": [
+      "Anthropic",
+      "Google",
+      "Meta",
+      "DeepSeek",
+      "Alibaba",
+      "Mistral AI"
+    ]
+  },
+  "buys_ge20": {
+    "k_models": 4,
+    "ai_spread": 0.276,
+    "analyst_spread": 0.556,
+    "ai_tighter_share": 0.93,
+    "wilcoxon_p": 2.843748309192805e-16,
+    "ai_chance": 0.38,
+    "analyst_chance": 0.595,
+    "ai_ratio": 0.725,
+    "analyst_ratio": 0.936,
+    "ratio_gap_ai_minus_analyst": -0.21,
+    "gap_ci95": [
+      -0.343,
+      -0.048
+    ],
+    "models": [
+      "Google",
+      "Meta",
+      "Alibaba",
+      "Mistral AI"
+    ]
+  },
+  "buys_ge10_without_mistral": {
+    "k_models": 4,
+    "ai_spread": 0.308,
+    "analyst_spread": 0.58,
+    "ai_tighter_share": 0.89,
+    "wilcoxon_p": 1.4591661045081625e-15,
+    "ai_chance": 0.42,
+    "analyst_chance": 0.633,
+    "ai_ratio": 0.732,
+    "analyst_ratio": 0.915,
+    "ratio_gap_ai_minus_analyst": -0.183,
+    "gap_ci95": [
+      -0.339,
+      -0.06
+    ],
+    "models": [
+      "Anthropic",
+      "Google",
+      "Meta",
+      "Alibaba"
+    ]
+  },
+  "top5_leave_one_model_out": {
+    "Alibaba": 3.01,
+    "Anthropic": 3.09,
+    "DeepSeek": 3.05,
+    "Google": 2.83,
+    "Meta": 3.09,
+    "OpenAI": 2.91,
+    "xAI": 3.01
+  },
+  "top5_leave_one_model_out_range": [
+    2.83,
+    3.09
+  ],
+  "casual_switches": {
+    "buy_to_hold_or_decline": 38,
+    "hold_to_buy": 1,
+    "unchanged": 105,
+    "sign_test_p": 1.4551915228366852e-10
+  }
+}

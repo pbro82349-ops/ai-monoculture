@@ -1,0 +1,66 @@
+[
+  {
+    "company": "OpenAI",
+    "country": "US",
+    "model": "openai/gpt-6.2-sol",
+    "price_in_per_M": 2.0,
+    "price_out_per_M": 10.0,
+    "released": "2026-11-17"
+  },
+  {
+    "company": "Anthropic",
+    "country": "US",
+    "model": "anthropic/claude-sonnet-5.5",
+    "price_in_per_M": 2.0,
+    "price_out_per_M": 10.0,
+    "released": "2026-09-28"
+  },
+  {
+    "company": "Google",
+    "country": "US",
+    "model": "google/gemini-4-neon",
+    "price_in_per_M": 3.0,
+    "price_out_per_M": 15.0,
+    "released": "2026-11-18"
+  },
+  {
+    "company": "xAI",
+    "country": "US",
+    "model": "x-ai/grok-4.7",
+    "price_in_per_M": 2.0,
+    "price_out_per_M": 6.0,
+    "released": "2026-09-21"
+  },
+  {
+    "company": "Meta",
+    "country": "US",
+    "model": "meta/muse-ember-1.1",
+    "price_in_per_M": 0.07,
+    "price_out_per_M": 0.35,
+    "released": "2026-12-08"
+  },
+  {
+    "company": "DeepSeek",
+    "country": "China",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "price_in_per_M": 0.034,
+    "price_out_per_M": 0.46,
+    "released": "2026-12-14"
+  },
+  {
+    "company": "Alibaba",
+    "country": "China",
+    "model": "qwen/qwen4-max",
+    "price_in_per_M": 1.425,
+    "price_out_per_M": 4.275,
+    "released": "2026-11-15"
+  },
+  {
+    "company": "Mistral AI",
+    "country": "France",
+    "model": "mistralai/mistral-large-4-0",
+    "price_in_per_M": 0.7,
+    "price_out_per_M": 2.1,
+    "released": "2026-10-06"
+  }
+]
